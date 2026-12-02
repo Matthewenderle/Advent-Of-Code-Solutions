@@ -293,3 +293,15 @@ export const getLineCoordinates = (coord1, coord2, array, between = false) => {
 
   return coordinates;
 };
+
+export const range = (min, max) => {
+  const start = Number(min);
+  const end = Number(max);
+  const result = [];
+
+  for (let i = start; i <= end; i++) {
+    result.push(i);
+  }
+
+  return result;
+};
