@@ -99,3 +99,19 @@ const calculate = (a, b, operator) => {
       throw new Error(`Invalid operator: ${operator}`);
   }
 };
+
+export const range = (start, end) => {
+  const result = [];
+  for (let i = start; i <= end; i++) {
+    result.push(i);
+  }
+  return result;
+};
+
+export function isEven(n) {
+  return n % 2 == 0;
+}
+
+export function isOdd(n) {
+  return Math.abs(n % 2) == 1;
+}

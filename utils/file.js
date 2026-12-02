@@ -10,3 +10,7 @@ import fs from 'fs';
 export const fileToArray = (filePath, splitVal = '\n') => {
   return fs.readFileSync(filePath, 'utf-8').toString().trim().split(splitVal);
 };
+
+export const fileToString = (filePath) => {
+  return fs.readFileSync(filePath, 'utf-8').toString().trim();
+};
