@@ -7,6 +7,6 @@
  */
 import fs from 'fs';
 
-export const fileToArray = (filePath) => {
-  return fs.readFileSync(filePath, 'utf-8').toString().trim().split('\n');
+export const fileToArray = (filePath, splitVal = '\n') => {
+  return fs.readFileSync(filePath, 'utf-8').toString().trim().split(splitVal);
 };
