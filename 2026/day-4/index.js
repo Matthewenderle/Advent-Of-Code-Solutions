@@ -5,8 +5,8 @@ const modes = {
   real: true,
 };
 
-const correctDevPart1 = 16;
-const correctDevPart2 = 0;
+const correctDevPart1 = 31;
+const correctDevPart2 = 16;
 
 export default function (date) {
   const [year, day] = date.split('/');
@@ -47,8 +47,10 @@ const part1Solution = (inputFile) => {
 };
 
 const part2Solution = (inputFile) => {
-  let solution = 0;
-  return solution;
+  // inputFile = ['rro???g?g?????r???????g???yy?v?o???vb?g???y??v?or????r?o????????r??v?r']
+
+  const singleLine = [inputFile.join('')]
+  return part1Solution(singleLine);
 };
 
 
