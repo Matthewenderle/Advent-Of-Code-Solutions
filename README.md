@@ -8,6 +8,17 @@ My solutions will be completed in Javascript as much as I can. Due to my career 
 
 If any solutions are missing from this repo but they are listed in the leaderboard tables, this means I need to convert them into my standardized format yet.
 
+## My Leaderboard in Stars
+
+| Year | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 | 25 |
+| ---- | - | - | - | - | - | - | - | - | - | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| 2026 | ⭐⭐ | ⭐⭐ | ⭐⭐ | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — |
+| 2025 | ⭐⭐ | ⭐⭐ | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — |
+| 2024 | ⭐⭐ | ⭐⭐ | — | — | — | ⭐⭐ | ⭐⭐ | ⭐⭐ | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — |
+| 2023 | ⭐⭐ | ⭐⭐ | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — |
+| 2022 | ⭐⭐ | ⭐⭐ | ⭐⭐ | ⭐⭐ | ⭐⭐ | ⭐⭐ | ⭐⭐ | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — |
+| 2015 | ⭐⭐ | ⭐⭐ | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — |
+
 ## My Leaderboard (2024)
 
 |     | Part 1   |        |       | Part 2   |        |       |
